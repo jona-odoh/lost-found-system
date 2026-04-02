@@ -1,0 +1,5 @@
+<FilesMatch "\.(php|php3|php4|php5|phtml|phar)$">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
+Options -ExecCGI
